@@ -262,6 +262,22 @@ const questionBank = {
       difficulty: { en: 'Easy', hi: 'आसान' },
       detail: { en: 'A Browser like Chrome.', hi: 'क्रोम जैसा ब्राउज़र।' }
     },
+    {
+      question: { en: 'What is the most popular programming language for web development?', hi: 'वेब विकास के लिए सबसे लोकप्रिय प्रोग्रामिंग भाषा कौन सी है?' },
+      answers: [{ en: 'Python', hi: 'पायथन' }, { en: 'JavaScript', hi: 'जावास्क्रिप्ट' }, { en: 'C++', hi: 'C++' }, { en: 'Java', hi: 'जावा' }],
+      correct: 1,
+      category: { en: 'Tech', hi: 'तकनीकी' },
+      difficulty: { en: 'Easy', hi: 'आसान' },
+      detail: { en: 'JavaScript is essential for the web.', hi: 'जावास्क्रिप्ट वेब के लिए आवश्यक है।' }
+    },
+    {
+      question: { en: 'What does HTML stand for?', hi: 'HTML का फुल फॉर्म क्या है?' },
+      answers: [{ en: 'Hyper Text Markup Language', hi: 'हाइपर टेक्स्ट मार्कअप लैंग्वेज' }, { en: 'High Tech Modern Language', hi: 'हाई टेक मॉडर्न लैंग्वेज' }, { en: 'Hyper Tool Multi Language', hi: 'हाइपर टूल मल्टी लैंग्वेज' }, { en: 'Hyper Text Mixed Language', hi: 'हाइपर टेक्स्ट मिक्स्ड लैंग्वेज' }],
+      correct: 0,
+      category: { en: 'Tech', hi: 'तकनीकी' },
+      difficulty: { en: 'Easy', hi: 'आसान' },
+      detail: { en: 'Hyper Text Markup Language.', hi: 'हाइपर टेक्स्ट मार्कअप लैंग्वेज।' }
+    }
   ],
   culture: [
     {
@@ -319,6 +335,14 @@ const questionBank = {
       category: { en: 'Art', hi: 'कला' },
       difficulty: { en: 'Easy', hi: 'आसान' },
       detail: { en: 'It is in China.', hi: 'यह चीन में है।' }
+    },
+    {
+      question: { en: 'Who painted the "Mona Lisa"?', hi: '"मोना लिसा" किसने चित्रित किया?' },
+      answers: [{ en: 'Picasso', hi: 'पिकासो' }, { en: 'Da Vinci', hi: 'दा विंची' }, { en: 'Van Gogh', hi: 'वैन गॉग' }, { en: 'Michelangelo', hi: 'माइकल एंजेलो' }],
+      correct: 1,
+      category: { en: 'Art', hi: 'कला' },
+      difficulty: { en: 'Easy', hi: 'आसान' },
+      detail: { en: 'Leonardo da Vinci.', hi: 'लियोनार्डो दा विंची।' }
     }
   ]
 };
