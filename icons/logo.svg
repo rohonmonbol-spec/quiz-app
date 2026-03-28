@@ -1,0 +1,37 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f3ff" /> <!-- Cyan -->
+      <stop offset="50%" stop-color="#bc13fe" /> <!-- Purple -->
+      <stop offset="100%" stop-color="#00ff66" /> <!-- Green -->
+    </linearGradient>
+    <filter id="neon_glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Hexagonal circuit background -->
+  <path d="M256 50 L450 150 L450 362 L256 462 L62 362 L62 150 Z" stroke="rgba(0, 243, 255, 0.2)" stroke-width="2" fill="none" />
+  
+  <!-- Brain Outlines -->
+  <g filter="url(#neon_glow)">
+    <path d="M256 70 C150 70 80 150 80 250 C80 350 150 430 256 430 C362 430 432 350 432 250 C432 150 362 70 256 70 Z" 
+          stroke="url(#brainGradient)" stroke-width="12" fill="none" stroke-linecap="round" />
+    
+    <!-- Central Lightning/Neural Spark -->
+    <path d="M256 120 L220 240 L280 220 L240 340 L300 320 L260 400" 
+          stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <!-- Pulse Nodes -->
+    <circle cx="210" cy="180" r="8" fill="#00f3ff" />
+    <circle cx="302" cy="180" r="8" fill="#bc13fe" />
+    <circle cx="160" cy="280" r="8" fill="#00ff66" />
+    <circle cx="352" cy="280" r="8" fill="#f3ff00" />
+  </g>
+
+  <!-- Circuit Lines -->
+  <path d="M210 180 L80 150" stroke="rgba(0, 243, 255, 0.3)" stroke-width="2" />
+  <path d="M302 180 L450 150" stroke="rgba(188, 19, 254, 0.3)" stroke-width="2" />
+  <path d="M160 280 L62 362" stroke="rgba(0, 255, 102, 0.3)" stroke-width="2" />
+</svg>

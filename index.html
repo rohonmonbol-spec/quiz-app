@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz App</title>
+  <meta name="description" content="A simple quiz app to test your knowledge.">
+  <meta name="theme-color" content="#050508" />
+
+  <link rel="icon" type="image/svg+xml" href="icons/logo.svg">
+  <link rel="manifest" href="manifest.json?v=1.0.4" />
+  <link rel="stylesheet" href="styles.css?v=1.0.4" />
+  <script src="auth.js?v=1.0.4"></script>
+  <script src="theme.js?v=1.0.4" defer></script>
+</head>
+<body>
+  <!-- Startup Splash Screen -->
+  <div id="splash" class="splash-screen">
+    <div class="splash-content">
+      <img src="icons/logo.svg" alt="GK Sprint Logo" class="splash-logo">
+      <div class="boot-loader">
+        <div class="boot-bar"></div>
+      </div>
+      <p class="boot-text">Loading App...</p>
+    </div>
+  </div>
+
+  <div class="bg-glow"></div>
+  <div class="bg-scanline"></div>
+  <div class="bg-circuit"></div>
+  <div id="confetti" class="confetti-container"></div>
+
+  <main class="app" id="app">
+    <header class="app__header" role="banner" style="margin-bottom: 24px;">
+      <div class="logo-container">
+        <p class="eyebrow">Welcome to GK Sprint</p>
+        <div class="logo-wrapper">
+
+          <h1>GK Sprint</h1>
+        </div>
+      </div>
+      <div class="status" id="status">
+        <div class="status__group" id="streakGroup" role="status">
+          <span class="status__label">Streak</span>
+          <span class="status__value" id="streak">0x</span>
+        </div>
+        <div class="status__group" role="status">
+          <span class="status__label">Progress</span>
+          <span class="status__value" id="progress">0 / 0</span>
+          <div class="status__bar" aria-hidden="true">
+            <div class="status__bar-fill" id="progressBar"></div>
+          </div>
+        </div>
+        <div class="status__timer" id="timerContainer" aria-live="polite">
+          <span class="status__label">Time</span>
+          <strong id="timer">--</strong>
+        </div>
+        <div style="display: flex; gap: 8px;" class="header-actions">
+          <button class="btn btn--ghost" id="headerRestart" type="button">Refresh</button>
+          <button class="btn btn--danger" id="headerLogoutBtn" type="button">Exit</button>
+        </div>
+      </div>
+    </header>
+
+    <div id="installBanner" class="install-banner" hidden>
+      <p style="font-weight: 500;">Take this quiz offline?</p>
+      <button id="installBtn" class="btn btn--primary">Install App</button>
+    </div>
+
+    <section class="card card--entering" id="card" hidden role="region" aria-live="polite">
+      <div class="card__meta">
+        <span class="pill" id="category">Topic</span>
+        <span class="pill pill--muted" id="difficulty">Level</span>
+      </div>
+      <h2 class="question" id="question">Parsing data stream...</h2>
+      <div class="answers" id="answers" role="list"></div>
+      <p class="feedback" id="feedback" aria-live="assertive"></p>
+    </section>
+
+    <section class="card card--summary card--entering" id="summary" hidden role="region">
+      <h2>Results</h2>
+      
+      <div class="summary__visuals">
+        <div class="pie-chart-container" id="chartContainer">
+          <div class="pie-chart" id="pieChart" style="--percentage: 0deg;">
+            <div class="pie-chart-value" id="pieChartValue">0%</div>
+          </div>
+        </div>
+        <div>
+          <p class="summary__score" id="score" aria-live="polite"></p>
+          <div id="unlockedBadges" class="badges-container"></div>
+          <span class="summary__msg" id="summaryMsg"></span>
+        </div>
+      </div>
+      
+      <div class="summary__details" id="summaryDetails"></div>
+      <div class="leaderboard">
+        <h3>High Scores</h3>
+        <ol id="leaderboard"></ol>
+      </div>
+      <div class="summary__actions">
+        <button class="btn btn--primary" id="restart">Play Again</button>
+      </div>
+    </section>
+
+    <section class="card card--config card--entering" id="config" role="region" aria-labelledby="config-heading">
+      <h2 id="config-heading">Quiz Settings</h2>
+      <p class="muted">Set your preferences and start the quiz.</p>
+      <div id="error-feedback-config" class="feedback" style="color: var(--neon-red); margin-bottom: 1rem;" aria-live="assertive"></div>
+      <div class="config__grid">
+        <label class="field">
+          <span>Questions</span>
+          <input type="number" id="count" min="5" max="20" value="10" />
+        </label>
+        <label class="field">
+          <span>Topic</span>
+          <select id="topic">
+            <option value="mixed">All</option>
+            <option value="history">Past</option>
+            <option value="geography">Places</option>
+            <option value="sports">Sports</option>
+            <option value="culture">Art</option>
+            <option value="computerScience">Tech</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Language</span>
+          <select id="language">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+          </select>
+        </label>
+      </div>
+      <button class="btn btn--primary" id="start" style="width: 100%;">START</button>
+    </section>
+  </main>
+  <script src="app.js?v=1.0.4"></script>
+</body>
+</html>

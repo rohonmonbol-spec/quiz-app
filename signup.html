@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Join</title>
+
+  <link rel="icon" type="image/svg+xml" href="icons/logo.svg">
+  <link rel="stylesheet" href="styles.css?v=1.0.4" />
+  <script src="auth.js?v=1.0.4"></script>
+  <script src="theme.js?v=1.0.4" defer></script>
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <div class="bg-scanline"></div>
+  <div class="bg-circuit"></div>
+
+  <main class="app">
+    <header class="app__header" style="margin-bottom: 24px;">
+      <div class="logo-container">
+        <p class="eyebrow">Join Us</p>
+        <div class="logo-wrapper">
+
+          <h1>Sign Up</h1>
+        </div>
+      </div>
+    </header>
+
+    <section class="card card--entering" role="main">
+      <h2>Sign Up</h2>
+      <p class="muted">Join us today.</p>
+      <div id="error-feedback" class="feedback" style="color: var(--neon-red); margin-bottom: 1.5rem;" aria-live="assertive"></div>
+
+      <div class="config__grid">
+        <label class="field">
+          <span>Name</span>
+          <input type="text" id="name" placeholder="NODE_ALIAS" required aria-required="true" />
+        </label>
+        <label class="field">
+          <span>Email</span>
+          <input type="email" id="email" placeholder="identity@network.hub" required aria-required="true" />
+        </label>
+        <label class="field">
+          <span>Password</span>
+          <input type="password" id="password" placeholder="••••••••" required aria-required="true" />
+        </label>
+      </div>
+
+      <button class="btn btn--primary" id="signupBtn" style="width: 100%; margin-top: 20px;">DONE</button>
+
+      <p class="muted" style="margin-top: 2rem; text-align: center; font-family: var(--font-mono); font-size: 0.8rem;">
+        Wait, already have an account? <a href="login.html" style="color: var(--neon-cyan); text-decoration: underline;">Login</a>
+      </p>
+    </section>
+  </main>
+  <script src="signup.js?v=1.0.4"></script>
+</body>
+</html>

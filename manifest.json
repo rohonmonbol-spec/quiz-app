@@ -1,0 +1,17 @@
+{
+  "name": "GK Sprint | Neural Knowledge Interface",
+  "short_name": "GK Sprint",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#050508",
+  "theme_color": "#00f3ff",
+  "description": "A futuristic timed quiz PWA to test your knowledge.",
+  "icons": [
+    {
+      "src": "icons/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+
+}
